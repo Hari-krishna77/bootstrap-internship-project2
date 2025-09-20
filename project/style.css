@@ -1,0 +1,98 @@
+.hero-section {
+  background: url('images/hero.jpg') center/cover no-repeat;
+  min-height: 60vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+}
+
+
+:root {
+  --primary-color: #0d6efd; /* Bootstrap primary */
+  --secondary-color: #6c757d;
+  --accent-color: #ffc107;
+}
+body {
+  font-family: 'Segoe UI', sans-serif;
+  line-height: 1.6;
+  background-color: #f8f9fa; /* light background */
+}
+a {
+  color: var(--primary-color);
+}
+a:hover {
+  color: var(--accent-color);
+}
+
+
+
+.hero-section {
+  min-height: 50vh;
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+}
+.hero-section h1 {
+  font-size: 3rem;
+  font-weight: bold;
+}
+.hero-section p {
+  font-size: 1.2rem;
+}
+
+
+
+.card {
+  border-radius: 10px;
+  transition: transform 0.3s;
+}
+.card:hover {
+  transform: translateY(-5px);
+  box-shadow: 0 10px 20px rgba(0,0,0,0.1);
+}
+
+
+
+section {
+  padding: 60px 0;
+}
+
+
+input, textarea {
+  border-radius: 8px;
+}
+button {
+  border-radius: 8px;
+}
+
+
+
+
+.navbar {
+  border-radius: 0 0 10px 10px;
+}
+.nav-link.active {
+  font-weight: bold;
+}
+
+
+
+
+footer {
+  background-color: #f1f1f1;
+}
+footer p, footer a {
+  color: #333;
+}
+footer a:hover {
+  color: var(--primary-color);
+}
+
+
+
+
+.hero-section {
+  background: linear-gradient(rgba(0,0,0,0.4), rgba(0,0,0,0.4)), url('hero.jpg') center/cover no-repeat;
+}
